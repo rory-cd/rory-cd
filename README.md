@@ -106,15 +106,6 @@ My 15 years as a graphic designer have shaped how I approach software developmen
 - **Clean aesthetics** - Design and functionality must work together
 
 
-## ⭐ Open to
-
-- Graduate and junior software engineering opportunities
-- Full-stack and backend development roles
-- Cloud engineering and AI development
-- Mobile application development
-- Cybersecurity opportunities
-- Open-source collaboration
-
 ---
 
 *Last updated: December 2026*
